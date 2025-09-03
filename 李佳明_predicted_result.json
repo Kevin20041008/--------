@@ -1,0 +1,66 @@
+[
+  {
+    "image_name": "output (1).png",
+    "objects": [
+      {
+        "label": "People",
+        "bbox": [
+          130,
+          230,
+          190,
+          430
+        ]
+      },
+      {
+        "label": "People",
+        "bbox": [
+          300,
+          220,
+          360,
+          420
+        ]
+      }
+    ]
+  },
+  {
+    "image_name": "output2.png",
+    "objects": [
+      {
+        "label": "People",
+        "bbox": [
+          700,
+          180,
+          750,
+          380
+        ]
+      },
+      {
+        "label": "bike",
+        "bbox": [
+          880,
+          330,
+          1020,
+          530
+        ]
+      },
+      {
+        "label": "bike",
+        "bbox": [
+          1050,
+          300,
+          1170,
+          520
+        ]
+      },
+      {
+        "label": "Roadblock",
+        "bbox": [
+          460,
+          280,
+          490,
+          340
+        ]
+      }
+    ]
+  }
+]
